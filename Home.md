@@ -5,7 +5,10 @@ The Chess pieces and the Blocks beneath them can only be destroyed using the Rod
 They can also only be Rotated using the Rod of Rotation.
 Chess Pieces can be moved with the fitting Rod of Moving.
 The Pieces can move over basically any Block except for Water, Lava and Glass.
+
 Have Fun!
+
+(Don`t forget to check out the Rules page)
 ![2023-08-27_15 15 38](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/30086749-6370-4c66-9814-72e2c08663e3)
 ![2023-08-27_15 15 06](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/99ccd8c8-f6b9-45e1-89bd-711f60932b1a)
 ![2023-08-27_15 17 32](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/adb195ea-4e06-4428-a875-7bcae1092d93)
