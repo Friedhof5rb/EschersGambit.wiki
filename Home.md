@@ -14,4 +14,4 @@ Have Fun!
 ![2023-08-27_15 18 57](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/50fde7f3-4cca-4957-84c7-c522b11fb287)
 ![2023-08-27_15 18 38](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/ce18bcb9-1e4d-4c1d-bf2b-a6156acb0486)
 ![2023-08-27_15 18 00](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/acff968b-8dd5-4510-b43e-85a555ecfa4b)
-![2023-08-27_15 17 40](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/86e6a15c-b164-4270-a3e5-96c2f4ce32e1)
+
