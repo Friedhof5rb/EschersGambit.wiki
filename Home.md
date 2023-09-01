@@ -1,7 +1,7 @@
 Welcome to the SpaceBlockChess wiki!
 This is a Fabric Mod for Minecraft.
 It currently only works for the Version Fabric 1.18.2-0.14.14.
-The Chess pieces and the Blocks beneath them can only be destroyed using the Rod of Destruction.
+The Chess pieces and the Blocks beneath them can only be destroyed using the Rod of Removal.
 They can also only be Rotated using the Rod of Rotation.
 Chess Pieces can be moved with the fitting Rod of Moving.
 The Pieces can move over basically any Block except for Water, Lava and Glass.
