@@ -39,6 +39,7 @@ The Survival Mode:
 This is the default. 
 Only in this Mode can you obtain the Chess Core Item. It is dropped when you hit a Zombie that has 1 HP. Also you can easily break all the Itemframes and Blocks that have them (This only applies to Itemframes placed while the Gamerule was true).
 
+<h2>Regarding Rotational Mechanics </h2>
 Also in two Dimensions there is no difference for example for the Knight whether it moves 2 forward and 1 right or 1 right and 2 forward, meaning the Definition of Moves is Symmetrical. 
 
 In this Version of the Game this does not hold true any more, meaning a Piece that moves 2 forward and 1 right might not end up in the same Place as a Piece that moves 1 right and 2 forward. Therefore the Forward-Backward-Axis is always Prioritized while Moving. It's different for the Knight. The Knight prioritizes the longer Axis(The 2 first then the 1).
