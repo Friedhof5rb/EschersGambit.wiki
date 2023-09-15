@@ -31,7 +31,7 @@ Only the according Tower and the according King of the same Colour can castle an
 /printpool: shows the current content of the pool <br />
 /randomChessFigures: randomly place the Chess Figures from the Pool in the selected Area <br />
 /clearChess: clear all Figures from the selected Area <br />
-/chessCube: generates a Chess-Colored Cuboid from the selected Positions
+/chessCube: generates a Chess-Colored Cuboid from the selected Positions <br/>
 /switchChessNotationVisibility: toggles the Visibility of the Chess Notation
 
 <h2>Note:</h2>
