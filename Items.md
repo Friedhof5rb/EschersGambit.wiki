@@ -1,6 +1,7 @@
 <h2>This Mod adds some Utility Items:</h2>
 
-White Rod of Moving, Black Rod of Moving, Rod of Removal, Rod of Rotation(and Move Highlighter).
+White Rod of Moving, Black Rod of Moving, Yellow Rod of Moving, Pink Rod of Moving,
+ Rod of Removal, Rod of Rotation(and Move Highlighter).
 
 <h2> Crafting Materials: </h2>
 Chess Core
@@ -9,9 +10,13 @@ Chess Core
 
 Black Bishop, Black King, Black Knight, Black Pawn, Black Queen, Black Rook,
 White Bishop, White King, White Knight, White Pawn, White Queen, White Rook,
-2+ White Pawn and 2+ Black Pawn.
+Yellow Bishop, Yellow King, Yellow Knight, Yellow Pawn, Yellow Queen, Yellow Rook,
+Pink Bishop, Pink King, Pink Knight, Pink Pawn, Pink Queen, Pink Rook,
+2+ White Pawn, 2+ Black Pawn, 2+ Yellow Pawn, 2+ Pink Pawn,
+Castle White King, Castle White Rook, Castle Black King, Castle Black Rook,
+Castle Yellow King, Castle Yellow Rook and Castle Pink King, Castle Pink Rook.
 
-and also versions for every Chess Piece for when they are selected during a turn or marked as a Figure that can be taken.
+and also versions for every Chess Piece for when they are selected during a turn or marked as a Figure that can be taken(And versions for every Rook marked for Castling).
 
 <h2>Utility Items Explanation:</h2>
 
