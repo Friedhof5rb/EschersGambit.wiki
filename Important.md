@@ -24,15 +24,15 @@ Only the according Tower and the according King of the same Colour can castle an
 
 
 <h2> Commands: </h2>
-/chessPos1: Select the first Corner <br />
-/chessPos2: Select the Second Corner <br />
-/addToPool: Add the Figure in the Mainhand to the Pool(with count) <br />
-/removeFrompool: Remove the Figure in the Mainhand from the Pool(with count) <br />
-/printpool: shows the current content of the pool <br />
-/randomChessFigures: randomly place the Chess Figures from the Pool in the selected Area <br />
-/clearChess: clear all Figures from the selected Area <br />
-/chessCube: generates a Chess-Colored Cuboid from the selected Positions <br/>
-/switchChessNotationVisibility: toggles the Visibility of the Chess Notation
+/chess pos1 Select the first Corner <br />
+/chess pos2: Select the Second Corner <br />
+/chess addToPool: Add the Figure in the Mainhand to the Pool(with count) <br />
+/chess removeFrompool: Remove the Figure in the Mainhand from the Pool(with count) <br />
+/chess printpool: shows the current content of the pool <br />
+/chess randomFigures: randomly place the Chess Figures from the Pool in the selected Area <br />
+/chess clearFigures: clear all Figures from the selected Area <br />
+/chess cube: generates a Chess-Colored Cuboid from the selected Positions <br/>
+/chess toggleNotationVisibility: toggles the Visibility of the Chess Notation
 
 <h2>Note:</h2>
 The Rotation of the Figures can be ignored for the most part except for the Pawns. One might still Rotate the Figures accordingly for Aesthetic Reasons.
