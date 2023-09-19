@@ -1,4 +1,4 @@
-<h1>Welcome to my SpaceBlockChess Mod!</h1>
+<h1>Welcome to the Escher's Gambit Mod!</h1>
 
 This Mod is based on the Game of Chess but Figures can move on Walls!
 The Figures are displayed using Items in Item Frames.
