@@ -22,6 +22,8 @@ The Aim of this Mod is to provide a Sandbox that can be used in different ways.
 <h2>Castling:</h2>
 Only the according Tower and the according King of the same Colour can castle and only when the Space required is unoccupied. Once one of the Pieces move they become a Normal Piece of their Kind and can't castle any more.
 
+<h2>Torches:</h2>
+There a 4 special Torches, one for each Colour. If you hold a Torch in your hand given that the gamerule "canUseChessTorches" is true, you see all possible Moves indicated using particles. Only the Player that is holding the Torch can see the Particles.
 
 <h2> Commands: </h2>
 /chess pos1 Select the first Corner <br />
