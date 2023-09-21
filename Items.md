@@ -1,6 +1,7 @@
 <h2>This Mod adds some Utility Items:</h2>
 
 White Rod of Moving, Black Rod of Moving, Yellow Rod of Moving, Pink Rod of Moving,
+White Torch, Black Torch, Yellow Torch, Pink Torch,
  Rod of Removal, Rod of Rotation(and Move Highlighter).
 
 <h2> Crafting Materials: </h2>
