@@ -5,14 +5,12 @@ The Figures are displayed using Items in Item Frames.
 
 Have Fun!
 
-(Don't forget to check out the Rules page)
-![2023-08-27_15 15 38](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/30086749-6370-4c66-9814-72e2c08663e3)
-![2023-08-27_15 15 06](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/99ccd8c8-f6b9-45e1-89bd-711f60932b1a)
-![2023-08-27_15 17 32](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/adb195ea-4e06-4428-a875-7bcae1092d93)
-![2023-08-27_15 17 40](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/86e6a15c-b164-4270-a3e5-96c2f4ce32e1)
-![2023-08-27_15 16 58](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/9ffb7c01-c044-4107-996d-3607669dec54)
-![2023-08-27_15 16 36](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/a7264987-a75c-488f-b8f4-1826a67a7470)
-![2023-08-27_15 18 57](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/50fde7f3-4cca-4957-84c7-c522b11fb287)
-![2023-08-27_15 18 38](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/ce18bcb9-1e4d-4c1d-bf2b-a6156acb0486)
-![2023-08-27_15 18 00](https://github.com/Friedhof5rb/SpaceBlockChess/assets/109278954/acff968b-8dd5-4510-b43e-85a555ecfa4b)
 
+
+![2023-09-19_14 35 58](https://github.com/Friedhof5rb/EschersGambit/assets/109278954/4d7f4763-4b30-45b1-af9e-48016f9f256c)
+![2023-09-19_14 36 14](https://github.com/Friedhof5rb/EschersGambit/assets/109278954/3a7f7b03-cd4b-4856-8abd-5b26f27885de)
+![2023-09-19_14 36 19](https://github.com/Friedhof5rb/EschersGambit/assets/109278954/668a47ad-9c1a-4e4a-9b3a-8bdb1cae1f06)
+![2023-09-19_14 36 43](https://github.com/Friedhof5rb/EschersGambit/assets/109278954/98a7df80-adda-4fe2-ad5a-ad87536789b2)
+![2023-09-19_14 37 03](https://github.com/Friedhof5rb/EschersGambit/assets/109278954/e06a4bed-7686-4131-abfa-e091e679bf15)
+![2023-09-19_14 37 25](https://github.com/Friedhof5rb/EschersGambit/assets/109278954/9e1f3700-cd3e-49a9-a266-a3959755e9d5)
+![2023-09-19_14 26 54](https://github.com/Friedhof5rb/EschersGambit/assets/109278954/c5c2e09a-7c3b-42e4-8841-2510fa45b96f)
