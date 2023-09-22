@@ -4,9 +4,6 @@
 
 - En Passant
 
-- Check and Checkmate (You have to take the King and Players in the area will be notified when you do)
-
-
 <h2>Rules:</h2>
 
 
