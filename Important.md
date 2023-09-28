@@ -1,9 +1,3 @@
-<h2> Not Included:</h2>
-
-- Pawn Promotion (but you can do it manually however you like)
-
-- En Passant
-
 <h2>Rules:</h2>
 
 
