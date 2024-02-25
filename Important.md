@@ -1,15 +1,3 @@
-<h2>Rules:</h2>
-
-
-  1.  At their Turn a Player can move a Piece of their own Colour.
-
-  2. When the Opponents King is taken by you, you have won.
-
-  3.  The Rod of Rotation and Rod of Removal are banned during the Game.
-
-Feel free to change the Rules as you like and maybe even come up with your own Boards :) \
-The Aim of this Mod is to provide a Sandbox that can be used in different ways.
-
 <h2>Castling:</h2>
 Only the according Tower and the according King of the same Colour can castle and only when the Space required is unoccupied. Once one of the Pieces move they become a Normal Piece of their Kind and can't castle any more.
 
@@ -42,7 +30,7 @@ It is recommended to install some other Mod that allows Players to change size s
 
 The Survival Mode:
 This is the default. 
-Only in this Mode can you obtain the Chess Core Item. It is dropped when you hit a Zombie that has 1 HP. Also you can easily break all the Itemframes and Blocks that have them (This only applies to Itemframes placed while the Gamerule was true).
+Only in this Mode can you obtain the Chess Core Item. It is dropped when you kill a Zombie. Also you can easily break all the Itemframes and Blocks that have them (This only applies to Itemframes placed while the Gamerule was true).
 
 <h2>Regarding Rotational Mechanics:</h2>
 Also in two Dimensions there is no difference for example for the Knight whether it moves 2 forward and 1 right or 1 right and 2 forward, meaning the Definition of Moves is Symmetrical. 
