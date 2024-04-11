@@ -2,7 +2,7 @@
 
 White Rod of Moving, Black Rod of Moving, Yellow Rod of Moving, Pink Rod of Moving,
 White Torch, Black Torch, Yellow Torch, Pink Torch,
- Rod of Removal, Rod of Rotation(and Move Highlighter).
+ Rod of Removal, Rod of Rotation and the Universal Rod of Chess(and Move Highlighter).
 
 <h2> Crafting Materials: </h2>
 Chess Core
@@ -27,5 +27,7 @@ The White Figures can be selected, deselected or moved with the White Rod of Mov
 the Black Figures can be selected, deselected or moved with the Black Rod of Moving, so Players don't accidentality move their Opponents Figures.
 
 You move, select or deselect an Item by Right Clicking it with the fitting Staff of Moving.
-You rotate it by Right Clicking it with the Rod of Rotation.
+You rotate it by Right Clicking it with the Rod of Rotation or shift right clicking for Rotating in the other Direction.
 You remove it by Left Clicking with the Rod of Removal.
+
+You can also do the Moving for all Colours, Rotating and Destroying using the Universal Rod of Chess.
